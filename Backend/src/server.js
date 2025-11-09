@@ -20,4 +20,6 @@ app.listen(PORT, ()=>{
     console.log(`server is listening at port ${PORT}`)
 })
 
+//use express router to create route api , those api will be clean and readable
+
 
